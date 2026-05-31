@@ -1,0 +1,49 @@
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Virtual environments ---------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# --- Environment / secrets --------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# --- Media uploads (user content, not source) -------------------------------
+media/images/*
+media/videos/*
+!media/images/.gitkeep
+!media/videos/.gitkeep
+
+# --- Databases / migrations artifacts --------------------------------------
+*.sqlite3
+*.db
+
+# --- Testing / coverage -----------------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# --- IDE / editor -----------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---------------------------------------------------------------------
+.DS_Store
+Thumbs.db
